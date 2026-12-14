@@ -37,7 +37,7 @@ doesn't quietly phone home. When something annoys me enough, it becomes a repo.
 
 <p align="center">
   <a href="https://lvspook.github.io/pipfade/"><img src="docs/assets/card-pipfade.svg" alt="pipfade — a see-through mini player for Brave, Chrome and Edge" width="45%"></a>
-  <a href="https://lvspook.github.io/LvS-Userscripts/"><img src="docs/assets/card-userscripts.svg" alt="LvS Userscripts — browser scripts for Chrome, Edge and Brave" width="45%"></a>
+  <a href="https://lvspook.github.io/LvS-Userscripts/#steam-crack-status"><img src="docs/assets/card-userscripts.svg" alt="LvS Userscripts — browser scripts for Chrome, Edge and Brave" width="45%"></a>
 </p>
 
 <p align="center">
