@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 268" width="600" height="268" role="img" aria-label="LvS Userscripts — browser scripts for Chrome, Edge and Brave">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#121005"/><stop offset="55%" stop-color="#0d0c08"/><stop offset="100%" stop-color="#0a0a09"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.84" cy="0.12" r="0.62">
+      <stop offset="0%" stop-color="#e8b93e" stop-opacity="0.22"/><stop offset="100%" stop-color="#e8b93e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#f2d98a"/>
+    </linearGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <clipPath id="band"><rect x="0" y="248" width="600" height="20"/></clipPath>
+  </defs>
+
+  <rect width="600" height="268" fill="url(#bg)"/>
+  <rect width="600" height="268" fill="url(#glow)"/>
+
+  <g stroke="#e8b93e" stroke-opacity="0.07" stroke-width="1">
+    <path d="M0 67h600M0 134h600M0 201h600"/>
+    <path d="M120 0v268M240 0v268M360 0v268M480 0v268"/>
+  </g>
+
+  <!-- code brackets: a script, in one mark -->
+  <g transform="translate(506 60)">
+    <rect x="-52" y="-52" width="104" height="104" rx="12" fill="none" stroke="#e8b93e" stroke-opacity="0.2" stroke-width="1.5"/>
+    <path d="M-16 -24 L-40 0 L-16 24" fill="none" stroke="#e8b93e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.35" filter="url(#soft)"/>
+    <path d="M16 -24 L40 0 L16 24" fill="none" stroke="#e8b93e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.35" filter="url(#soft)"/>
+    <path d="M-16 -24 L-40 0 L-16 24" fill="none" stroke="#e8b93e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 -24 L40 0 L16 24" fill="none" stroke="#e8b93e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M7 -28 L-7 28" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-40 38h80" stroke="#e8b93e" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <text x="34" y="52" font-family="Consolas, 'Cascadia Mono', ui-monospace, monospace"
+        font-size="9.5" fill="#e8b93e" fill-opacity="0.6" letter-spacing="2.4">04 // USERSCRIPTS</text>
+
+  <text x="34" y="112" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif"
+        font-size="41" font-weight="800" letter-spacing="-1" fill="url(#name)">LvS Userscripts</text>
+
+  <text x="34" y="142" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif"
+        font-size="14" fill="#b3a888">Browser scripts for Chrome, Edge and Brave.</text>
+  <text x="34" y="162" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif"
+        font-size="14" fill="#b3a888">Steam Crack Status first — one job per file.</text>
+
+  <g transform="translate(34 190)" font-family="Consolas, ui-monospace, monospace"
+     font-size="10" letter-spacing="1.4">
+    <circle cx="4" cy="-4" r="4" fill="#e8b93e"/>
+    <text x="14" y="0" fill="#e8d9a8">Userscript</text>
+    <text x="88" y="0" fill="#e8b93e" fill-opacity="0.5">/</text>
+    <text x="102" y="0" fill="#e8d9a8">Tampermonkey</text>
+    <text x="196" y="0" fill="#e8b93e" fill-opacity="0.5">/</text>
+    <text x="210" y="0" fill="#e8d9a8">MIT</text>
+    <rect x="248" y="-13" width="86" height="20" rx="2" fill="#e8b93e" fill-opacity="0.14"
+          stroke="#e8b93e" stroke-opacity="0.45"/>
+    <text x="291" y="1" text-anchor="middle" fill="#f2e3b0" fill-opacity="0.9" font-size="9">1 SCRIPT</text>
+  </g>
+
+  <g clip-path="url(#band)">
+    <g fill="#e8b93e" fill-opacity="0.16">
+      <path d="M-24 268 L22 248 H42 L-4 268 Z"/><path d="M46 268 L92 248 H112 L66 268 Z"/><path d="M116 268 L162 248 H182 L136 268 Z"/><path d="M186 268 L232 248 H252 L206 268 Z"/><path d="M256 268 L302 248 H322 L276 268 Z"/><path d="M326 268 L372 248 H392 L346 268 Z"/><path d="M396 268 L442 248 H462 L416 268 Z"/><path d="M466 268 L512 248 H532 L486 268 Z"/><path d="M536 268 L582 248 H602 L556 268 Z"/>
+    </g>
+  </g>
+
+  <path d="M0 248h600" stroke="#e8b93e" stroke-opacity="0.3" stroke-width="1"/>
+  <g stroke="#e8b93e" stroke-opacity="0.6" stroke-width="2" fill="none">
+    <path d="M12 34 L12 12 L34 12"/>
+    <path d="M588 34 L588 12 L566 12"/>
+  </g>
+</svg>

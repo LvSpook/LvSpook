@@ -13,6 +13,7 @@
 [![STATUS](https://img.shields.io/badge/BUILDING-000000?style=for-the-badge&logo=statuspage&logoColor=ff1f3d)](https://github.com/LvSpook?tab=repositories)
 [![BOOKBOX](https://img.shields.io/badge/BOOKBOX-000000?style=for-the-badge&logo=googlechrome&logoColor=ff1f3d)](https://lvspook.github.io/BookBox/)
 [![PIPFADE](https://img.shields.io/badge/PIPFADE-000000?style=for-the-badge&logo=windows&logoColor=ff1f3d)](https://lvspook.github.io/pipfade/)
+[![USERSCRIPTS](https://img.shields.io/badge/USERSCRIPTS-000000?style=for-the-badge&logo=googlechrome&logoColor=e8b93e)](https://lvspook.github.io/LvS-Userscripts/)
 [![SITE](https://img.shields.io/badge/lvspook.github.io-000000?style=for-the-badge&logo=githubpages&logoColor=ff1f3d)](https://lvspook.github.io/LvSpook/)
 
 </div>
@@ -36,6 +37,10 @@ doesn't quietly phone home. When something annoys me enough, it becomes a repo.
 
 <p align="center">
   <a href="https://lvspook.github.io/pipfade/"><img src="docs/assets/card-pipfade.svg" alt="pipfade — a see-through mini player for Brave, Chrome and Edge" width="45%"></a>
+  <a href="https://lvspook.github.io/LvS-Userscripts/"><img src="docs/assets/card-userscripts.svg" alt="LvS Userscripts — browser scripts for Chrome, Edge and Brave" width="45%"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/LvSpook?tab=repositories"><img src="docs/assets/card-more.svg?v=3" alt="More coming — small Windows tools in the workshop" width="45%"></a>
 </p>
 
